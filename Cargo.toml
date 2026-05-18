@@ -1,0 +1,9 @@
+[package]
+name = "morse-cli"
+version = "0.1.0"
+edition = "2021"
+description = "A feature-rich CLI tool for converting text to Morse code and back"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+colored = "2"
