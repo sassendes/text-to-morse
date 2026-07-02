@@ -168,11 +168,7 @@ echo "-- --- .-. ... . / -.-. --- -.. ." | morse-cli -d
 
 ---
 
-## Demo
 
-> _Screenshot placeholder — add a terminal screenshot here_
-
----
 
 ## License
 
