@@ -1,6 +1,8 @@
 use std::collections::HashMap;
 use std::sync::OnceLock;
-
+// can be an enum
+//   |
+//   \/
 pub const MORSE_TABLE: &[(char, &str)] = &[
     // Letters
     ('A', ".-"),
